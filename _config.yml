@@ -1,0 +1,9 @@
+title: Zakk Easterbrook
+description: "Zakk Easterbrook builds Next.js apps, investigates early Bitcoin and AI inference, and works in Ohio real estate, photography, wholesale and e-commerce."
+url: "https://zakkeasterbrook.github.io"
+baseurl: "/zakkeasterbrook"
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md

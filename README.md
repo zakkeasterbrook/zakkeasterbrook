@@ -1,168 +1,87 @@
 # Zakk Easterbrook
 
-**Mathematics · Machines · Code · Commerce**
-
-Independent researcher, multidisciplinary builder, entrepreneur and real estate professional.
+I build Next.js apps, wire sensors into machines, and turn photographs of real places into 3D models. I’m an independent researcher, an Ohio real estate agent, and the photographer behind Ebrook Studios. One of my favorite things I’ve ever found in code was 559 seconds that didn’t belong there.
 
 > A well-framed problem has an obvious answer.
 
-I like understanding how things work, especially when the answer isn't obvious. Mathematics, software, mechanical systems, markets and human behavior are different ways of looking at a world that never stops giving us questions.
-
-```text
-> question the premise
-> inspect the mechanism
-> build the experiment
-> verify the result
-> repeat
-```
-
-[Research](#research) · [Software](#software-and-systems) · [Hardware](#physical-computing-electronics-and-machine-building) · [Business & creative work](#beyond-the-code)
-
-## Curiosity, existence and freedom
-
-The fact that matter can organize into beings capable of questioning their own existence is, to me, extraordinary. We can measure energy, quantify information and model computation, yet the nature of consciousness and the meaning of existence remain profound open questions.
-
-We are part of the very system we are trying to understand.
-
-I learn because every answer reveals another question. I build because ideas deserve to be tested. I share because helping someone understand something, solve a problem or enjoy a meaningful experience is one of life's greatest rewards.
-
-Freedom, to me, is the ability to direct my own atoms through space and time — to choose what I learn, what I create and how I spend the time I have.
-
-**Technology is a tool. People are the purpose. Curiosity is the constant.**
-
-## A little history
-
-A family Macintosh, floppy disks, Windows and the early peer-to-peer internet. CAD, circuits, cameras, mechanical locks, networks and code. Different tools, same curiosity.
-
-I learned to program because I wanted to make things that didn't exist yet. I learned networking because real systems needed to communicate. I have never been particularly interested in staying within the boundaries of one discipline.
-
-Not everything I've built is on GitHub.
-
-*White hat. Black felt underneath.*
-
----
-
-## Current areas of investigation
-
-- Mathematical bounds on computation and AI inference.
-- Quantitative methods: probability, statistical inference, numerical modeling and sensitivity analysis.
-- Bitcoin's earliest protocol history, mining behavior and cryptographic evidence.
-- Permissionless systems, peer-to-peer networking and experimental blockchain architecture.
-- Full-stack Next.js applications, autonomous agents and practical AI infrastructure.
-- The relationship between information, computation and decision-making.
+[Full-page portfolio](https://zakkeasterbrook.github.io/zakkeasterbrook/) · [Research](#research) · [Companies and brands](#companies-and-brands) · [Software](#software-and-systems) · [Hardware and 3D](#hardware-and-3d)
 
 ## Research
 
-| Project | Focus |
-| :--- | :--- |
-| [Predictive Atom 5 (PA5)](https://github.com/zakkeasterbrook/PA5) | Decision-certified key–value cache retrieval for efficient AI inference. Mathematical error bounds, selective retrieval, synthetic benchmarks and numerical auditing. |
-| [Adaptive Compute Barrier](https://github.com/zakkeasterbrook/PA5/tree/main/research/adaptive-compute-barrier) | Preliminary mathematical research into score-aware inference budgets and adaptive computation. |
-| [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit) | Reproduction and correction of a published early Bitcoin mining timing test, using historical block headers and independent PHP/Python calculations. |
-| [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab) | Open collaborative investigation of mathematical, computational and practical problems, with human review and reproducible evidence. |
+**The 559 seconds.** Bitcoin blocks 264 and 265 carry timestamps 71 seconds apart. A published mining-analysis script reported 630. I went back to the headers and found that the subtraction started one block too early. Rebuilding the stated test also changed which observations qualified. The original counted 5 gaps under five minutes out of 1,881 cases. The rebuilt test counted 276 out of 754. Both counts include negative timestamp differences. You can run the PHP and Python calculations yourself. The timestamps alone can’t tell us who mined a block. [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit)
 
-### Selected technical observations
+**How much does an AI actually need to read?** In Predictive Atom 5 (PA5), I studied when a model can certify a particular attention decision after reading only part of its key–value cache. The proof covers a bias-free linear readout in exact arithmetic. The experiments use synthetic data. I also published the floating-point counterexample where the original Python prototype confidently picks the wrong answer. It’s a two-entry example you can run in a few lines. [PA5 paper and code](https://github.com/zakkeasterbrook/PA5) · [Numerical audit](https://github.com/zakkeasterbrook/PA5/blob/main/AUDIT.md)
 
-- **Bitcoin:** The Patoshi audit documents a 71-second block timestamp difference reported as 630 seconds by a published script. Across the audited dataset, the original implementation reports 5 of 1,881 selected differences below five minutes; implementing the stated rule gives 276 of 754. The samples differ, include negative differences, and do not establish miner identity.
-- **AI inference:** PA5 explores conditions under which an attention decision can be certified without reading the entire KV cache. The mathematical guarantee is restricted to the stated exact-arithmetic setting; a documented floating-point counterexample limits the original implementation. See the [numerical audit](https://github.com/zakkeasterbrook/PA5/blob/main/AUDIT.md).
-- **Mathematics:** Research interests include combinatorics, permutation groups, adaptive computation, numerical verification and experimental reasoning.
+I also study how to allocate a limited compute budget, and how probability, combinatorics and numerical experiments can narrow an open question. The Adaptive Compute Barrier is a preliminary mathematical study. Open Problems Lab is where I’m building a place to investigate questions in public and keep the evidence with the result. [Adaptive Compute Barrier](https://github.com/zakkeasterbrook/PA5/tree/main/research/adaptive-compute-barrier) · [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab)
 
-Research is preliminary where indicated in the original repositories. I value counterexamples as much as successful experiments.
+<a name="beyond-the-code"></a>
+
+## Companies and brands
+
+### Break Through Products and Amazon FBA
+
+I co-founded Break Through Products LLC and serve as its chief operating officer. We started with wholesale office supplies. My work with Fulfillment by Amazon (FBA) has included sourcing products, checking supplier invoices against inventory, and documenting what goes into a shipment. With ELYTE ONE, I worked on a private-label industrial paint marker, right down to the oil-based ink, bullet tip and pack sizes. [Meet the Break Through Products team](https://breakthroughproducts.io/pages/about-us)
+
+### ELYTE Giveaways and ELYTEWEAR
+
+My partners and I ran vehicle campaigns through **ELYTE Giveaways**. One featured a Nissan GT-R. There’s a moment in the campaign footage when you see its wheels glow. A few seconds of video could show people something a page of copy couldn’t. [Watch the original GT-R campaign clip](https://www.youtube.com/watch?v=r72cC3tDWyw)
+
+**ELYTEWEAR** is the apparel side of my work. The storefront brings together hoodies, tees and accessories, including a Bitcoin-inspired collection. It’s one place where my interests in design, e-commerce and early internet culture ended up on the same shelf. [ELYTEWEAR storefront](https://elytewear.com/) · [Crypto ELYTE collection](https://elytewear.com/pages/crypto-elyte)
+
+### Ohio real estate and Ebrook Studios
+
+I’ve been licensed in Ohio since 2014 and work with buyers and sellers in the Mahoning Valley through CENTURY 21 Lakeside Realty. My own tally through November 2026 was 239 MLS transactions and nearly $30 million in MLS sales volume, plus work outside the MLS. Pricing a house takes market data. Helping someone decide whether it’s the right house takes listening. [My real estate profile](https://zacharyeasterbrook-c21lakesiderealty.sites.c21.homes/) · [Homes by Zakk](https://www.facebook.com/HomesbyZakk)
+
+I founded **Ebrook Studios** because I wanted buyers to understand a property from its photographs. I’ve taken more than 75,000 photographs of homes, buildings and businesses across Ohio and Pennsylvania. The studio work grew to include portraits, product photography, commercial video and editing. On the marketing side, I’ve written listing campaigns, directed shoots, built business websites and used search and audience analytics to see what actually reached people. [Ebrook Studios](https://www.ebrookstudios.com/about)
 
 ## Software and systems
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [Spotboom](https://spotboom.io) | Commercial AI video SaaS: Next.js, model orchestration, authentication, credit accounting, payments and asynchronous media generation. |
-| [Bitchat Windows](https://github.com/zakkeasterbrook/bitchat-windows) | Offline peer-to-peer LAN messaging for Windows using .NET 8; no central server or account requirement. |
-| [TreeMaster Pro](https://github.com/zakkeasterbrook/TreeMaster_Pro) | Python/Tkinter desktop developer tool for file-tree management, project scaffolding and integrated code editing. |
-| [Agent Foundry](https://github.com/zakkeasterbrook/agent-foundry) | Experimental agent-first infrastructure, manifests, proof schemas and human-controlled automation. |
-| [Pokédex](https://github.com/zakkeasterbrook/Pokedex) | Interactive collection application with mobile camera capture, persistent user collections and Supabase authentication. |
-| [BlockPulse](https://github.com/zakkeasterbrook/blockpulse-next) | Next.js application project. |
-| AtomChain | Experimental Python blockchain prototype with signed transactions, account state and local block finalization. |
-| Ascend | Solana Devnet token issuance application with Phantom wallet integration; experimental market architecture. |
+I built **Spotboom** for the small-business owner who has a phone, a logo and a few minutes to make a video ad. Its “Respot” feature lets someone take an existing video idea and remake it with their own avatar and branding. I built the mobile interface with Next.js, React, TypeScript and Tailwind CSS. The app runs on Vercel, handles sign-in through Clerk, takes payments through Stripe Checkout, and tracks credits in Turso/libSQL while outside providers generate the images, voice and video. A job can take minutes. The customer needs to know where their video is and what happened to their credits if it fails. [Spotboom](https://spotboom.io) · [Architecture and generation flow](https://github.com/zakkeasterbrook/portfolio/tree/main/projects/spotboom)
 
-Additional public experiments: [3DME](https://github.com/zakkeasterbrook/3DME), [Dynamic Reality Overlay](https://github.com/zakkeasterbrook/dynamic-reality-overlay), [ARFUN](https://github.com/zakkeasterbrook/ARFUN), and [digital business cards](https://github.com/zakkeasterbrook/owens-construction-card).
+| Project | What I worked on |
+| --- | --- |
+| [Bitchat Windows](https://github.com/zakkeasterbrook/bitchat-windows) | A C# and .NET 8 chat client for people on the same local network. Peers can exchange messages while the internet is down. |
+| [TreeMaster Pro](https://github.com/zakkeasterbrook/TreeMaster_Pro) | A Windows-friendly Python and Tkinter tool for browsing file trees, scaffolding a project and editing its code in one place. |
+| [Pokédex](https://github.com/zakkeasterbrook/Pokedex) | A collection app that connects a phone camera to a saved collection, using Next.js and Supabase authentication. |
+| [Agent Foundry](https://github.com/zakkeasterbrook/agent-foundry) | An architecture exploration for coordinating software agents, recording evidence of their work and keeping a person in control. |
+| [AtomChain](https://github.com/zakkeasterbrook/portfolio/tree/main/projects/atomchain) | A local Python blockchain prototype with signed transactions, account state and block finalization. |
+| [Ascend](https://github.com/zakkeasterbrook/portfolio/tree/main/projects/ascend) | A token issuance prototype on Solana Devnet with Phantom wallet integration. |
 
-## Technical domains
+Other builds include BlockPulse in Next.js and a digital business card designed for sharing in person. My project index links to write-ups and identifies which projects are deployed, prototypes or design studies. [BlockPulse](https://github.com/zakkeasterbrook/blockpulse-next) · [Digital business card](https://github.com/zakkeasterbrook/owens-construction-card) · [Project index](https://github.com/zakkeasterbrook/portfolio)
 
-| Domain | Tools, methods and project experience |
-| :--- | :--- |
-| Full-stack applications | Next.js App Router, React, TypeScript, JavaScript, Node.js, Tailwind CSS, dynamic routes, serverless APIs, responsive interfaces |
-| Backend and infrastructure | Python, SQL, SQLite, Turso/libSQL, Supabase, Firebase, Vercel, Git, GitHub, webhooks, asynchronous jobs, deployment diagnostics |
-| AI systems | LLM integration, prompt engineering, multimodal generation, model APIs, agent orchestration, inference research, GPU/CUDA experimentation |
-| Blockchain and cryptography | Bitcoin Core, raw block data, UTXO analysis, ExtraNonce analysis, SHA-256, digital signatures, Solana, experimental blockchain state machines |
-| Computational research | Statistical analysis, numerical experiments, combinatorics, sequence analysis, stylometry, independent replication, reproducibility |
-| Desktop and networking | C#, .NET, Python, Tkinter, Windows, TCP/IP, NAT, port forwarding, router configuration, LAN messaging, remote connectivity and network diagnostics |
-| Digital engineering | CAD, photogrammetry, 3D reconstruction, photography, video production, interactive visualization, NFC/RFID experimentation |
-| Commercial systems | Stripe, Clerk, authentication, credit-based billing, technical SEO, analytics, business workflow automation |
+<a name="physical-computing-electronics-and-machine-building"></a>
 
-I also explore Rust, Anchor, functional programming and privacy-preserving systems. My work combines hands-on development, AI-assisted engineering, technical direction and independent verification; project repositories document the actual scope of implementation.
+## Hardware and 3D
 
-## Beyond the code
-
-Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes Ohio real estate (licensed since 2014), marketing, photography and digital media through Ebrook Studios, alongside practical experience in networking, physical security, embedded electronics and machine building.
-
-| Discipline | Practical experience |
-| :--- | :--- |
-| Real estate | More than a decade of residential real estate experience; approximately 239 MLS transactions and nearly $30 million in MLS sales volume as of November 2026, with additional off-MLS transactions reported. Property valuation, negotiation, market analysis, marketing and transaction management. |
-| Entrepreneurship | Commercial product development, business strategy, customer experience, pricing, automation and bringing ideas from concept to market. |
-| Photography and filmmaking | [Ebrook Studios](https://ebrookstudios.com) — professional photography, real estate and architectural imagery, commercial visual production, videography, editing, visual storytelling, photogrammetry and immersive digital experiences. |
-| Marketing and brand development | Real estate and commercial marketing, brand positioning, creative direction, advertising concepts, campaign development, social media content, audience development, search optimization and performance analytics. |
-| Marketing technology | AI-generated advertising, automated publishing workflows, digital lead-generation systems, responsive business websites, email infrastructure, analytics and conversion-oriented product design. |
-| Applied technology | Connecting software, hardware, business operations and real-world needs through practical tools and experiments. |
-
-I do not see these disciplines as separate identities. Real estate teaches negotiation, valuation and human behavior. Machine building teaches precision and respect for physical constraints. Photography teaches observation, composition and visual communication. Marketing teaches how to connect an idea with an audience and communicate its value. Mathematics and code provide a way to model, test and build. Entrepreneurship connects all of them to problems worth solving.
-
-My interests are not limited to a single industry, language or technical specialty. I am drawn to problems that require learning across boundaries.
-
-## Physical computing, electronics and machine building
-
-My interests extend beyond the screen. I have worked on physical machine builds, single-board computers, Arduino-based projects, sensor-driven systems and smart-home automation. I enjoy connecting software to the physical world and understanding how mechanical, electrical and computational components interact.
-
-| Area | Experience and exploration |
-| :--- | :--- |
-| Embedded systems | Arduino, microcontroller-based prototyping, single-board computing and hardware/software integration. |
-| Sensors and automation | Sensor integration, environmental monitoring concepts, event-driven control and smart-home projects. |
-| Physical machine building | Hands-on machine assembly, mechanical design exploration, component integration, testing and troubleshooting. |
-| Connected devices | Home automation, device communication, local control and Internet of Things concepts. |
-| Spatial computing | Photogrammetry, image-based 3D reconstruction, digital replicas of physical spaces, immersive environments and interactive 3D presentation. |
-| Security systems | Physical security, mechanical locks and safes, CCTV/DVR systems, surveillance networking and remote-access configuration. |
-| Hardware experimentation | GPU computing, NFC/RFID readers, computer hardware, peripherals and local computing environments. |
+I’ve built machines, assembled and tested mechanical components, and connected Arduino microcontrollers, single-board computers and sensors for smart-home projects. I learned networking on security-camera DVRs. Getting a picture to someone across town meant understanding what the router did to a connection on its way in. I still enjoy working on the whole path, from a physical switch or camera to the software that reads it.
 
 ### 3D and photogrammetry
 
-My work with 3D technology includes capturing physical environments through photography, reconstructing spatial geometry from imagery, developing high-fidelity digital assets and exploring interactive representations of real-world spaces. This connects my experience in photography, real estate, software and physical engineering.
+For a listing photo, I choose the angle that explains a room. For photogrammetry, I walk around it and deliberately photograph the same details from several angles. Those overlapping views let me reconstruct the geometry and turn a physical place into a digital space someone can explore. That work draws on CAD, photography and browser-based 3D. My public experiments include a glTF scene and early work with augmented reality and digital identity. [Dynamic Reality Overlay](https://github.com/zakkeasterbrook/dynamic-reality-overlay) · [ARFUN](https://github.com/zakkeasterbrook/ARFUN) · [3DME](https://github.com/zakkeasterbrook/3DME)
 
-Public repositories associated with my spatial and interactive technology experiments include [3DME](https://github.com/zakkeasterbrook/3DME), [ARFUN](https://github.com/zakkeasterbrook/ARFUN) and [Dynamic Reality Overlay](https://github.com/zakkeasterbrook/dynamic-reality-overlay). These are historical project references; individual implementation details should be evaluated from their source code.
+## Technical domains
 
-## Ebrook Studios — creative technology and marketing
+| Area | Tools and methods I work with |
+| --- | --- |
+| Web and infrastructure | Next.js App Router, React, TypeScript, JavaScript, Node.js, Tailwind CSS, responsive interfaces, serverless APIs, Git and deployment diagnostics. |
+| Data and commercial systems | Python, SQL, SQLite, Turso/libSQL, Supabase, Firebase, authentication, webhooks, billing, background jobs and workflow automation. |
+| AI and quantitative research | Model APIs, multimodal generation, AI-assisted engineering, GPU/CUDA experiments, probability, statistical inference, sensitivity analysis, sequence analysis, stylometry, permutation groups and independent replication. |
+| Bitcoin and distributed systems | Bitcoin Core, raw block headers, UTXOs, ExtraNonce patterns, SHA-256, digital signatures, peer-to-peer protocols and experimental ledger design. |
+| Desktop, electronics and networks | Windows, C#, .NET, Tkinter, TCP/IP, NAT, port forwarding, local networks, CCTV/DVRs, NFC/RFID readers, microcontrollers and sensor integration. |
+| Creative and commercial work | CAD, photogrammetry, 3D visualization, photography, filmmaking, brand positioning, advertising, copywriting, technical SEO, email, campaign analytics and wholesale operations. |
 
-Through [Ebrook Studios](https://ebrookstudios.com), I bring together photography, filmmaking, digital media and technology. My creative work informs how I design software interfaces, present real estate, develop commercial brands and build AI-powered media tools.
+I’m also learning Rust, Anchor, functional programming and privacy-preserving systems. With research, I start from the original data, write down what would change my mind, and keep the counterexample next to the claim.
 
-My marketing experience spans property campaigns, listing photography, promotional video, social media strategy, copywriting, digital branding, technical SEO, website development and analytics. I approach marketing as both a creative discipline and a measurable system: understand the audience, communicate clearly, test the approach and improve it.
+## A little history
 
-## Research and engineering principles
+One of my earliest computer memories is coloring dinosaurs on the family Macintosh. The game lived on a floppy disk. Windows became my workbench. AIM, LimeWire and BitTorrent got me interested in how strangers’ computers found each other. I learned CAD early and picked up code when I needed a tool. If it worked for the one person who needed it, that usually counted as a release.
 
-- Start with primary data.
-- Make claims reproducible.
-- Separate implemented systems from proposed architectures.
-- Preserve evidence and document limitations.
-- Build tools that make complex technology accessible.
+Growing up around a lock and camera business gave me a different education. A mechanical safe, a camera recorder and a network connection each have a point where you can stop guessing and observe what’s actually happening. That habit followed me into software.
 
-## Identity and primary sources
+## Curiosity, existence and freedom
 
-- **Name:** Zakk Easterbrook
-- **GitHub:** [github.com/zakkeasterbrook](https://github.com/zakkeasterbrook)
-- **AI research:** [PA5](https://github.com/zakkeasterbrook/PA5)
-- **Bitcoin research:** [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit)
-- **Open research:** [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab)
-- **Commercial AI:** [spotboom.io](https://spotboom.io)
-- **Real estate:** [Homes by Zakk](https://www.facebook.com/HomesbyZakk)
-- **Digital media:** [ebrookstudios.com](https://ebrookstudios.com)
-- **Portfolio:** [Project index](https://github.com/zakkeasterbrook/portfolio)
+I can measure the energy a machine spends answering a question. I still find it extraordinary that a collection of atoms can sit here wondering why it exists. Freedom, to me, is getting to decide where my atoms go and what I do with the time they have.
 
-For research citations, use the original repository, its citation metadata, versioned releases and documented limitations.
+I learn something every day because the next question is usually more interesting than repeating yesterday’s answer. The best part is still helping someone else. I like the moment I can hand over the camera, the keyboard or the keys and hear, “I’ve got it.”
 
----
-
-*Trust the evidence. Inspect the implementation.*
+*White hat. Black felt underneath.*
