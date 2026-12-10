@@ -1,6 +1,6 @@
 # Zakk Easterbrook
 
-**Independent computational researcher · Mathematical systems thinker · Full-stack software builder**
+**Independent researcher · Software builder · Entrepreneur · Real estate professional**
 
 I work at the intersection of mathematics, code, cryptography and intelligent systems. I build full-stack applications, investigate computational limits, reconstruct historical blockchain evidence and explore decentralized architectures.
 
@@ -72,9 +72,21 @@ Additional public experiments: [3DME](https://github.com/zakkeasterbrook/3DME), 
 
 I also explore Rust, Anchor, functional programming and privacy-preserving systems. My work combines hands-on development, AI-assisted engineering, technical direction and independent verification; project repositories document the actual scope of implementation.
 
-## Background
+## Beyond the code
 
 Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes aviation maintenance, Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
+
+| Discipline | Practical experience |
+| :--- | :--- |
+| Real estate | More than a decade of residential real estate experience; approximately 239 MLS transactions and nearly $30 million in MLS sales volume as of November 2026, with additional off-MLS transactions reported. Property valuation, negotiation, market analysis, marketing and transaction management. |
+| Entrepreneurship | Commercial product development, business strategy, customer experience, pricing, automation and bringing ideas from concept to market. |
+| Aviation and mechanical systems | Aviation maintenance, physical systems troubleshooting, mechanical diagnostics and practical problem-solving. |
+| Photography and filmmaking | Professional property and commercial imagery, visual storytelling, video production, photogrammetry and immersive digital experiences through Ebrook Studios. |
+| Applied technology | Connecting software, hardware, business operations and real-world needs through practical tools and experiments. |
+
+I do not see these disciplines as separate identities. Real estate teaches negotiation, valuation and human behavior. Mechanical work teaches precision and respect for physical constraints. Photography teaches observation. Mathematics and code provide a way to model, test and build. Entrepreneurship connects all of them to problems worth solving.
+
+My interests are not limited to a single industry, language or technical specialty. I am drawn to problems that require learning across boundaries.
 
 ## Research and engineering principles
 
@@ -92,6 +104,7 @@ Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology build
 - **Bitcoin research:** [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit)
 - **Open research:** [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab)
 - **Commercial AI:** [spotboom.io](https://spotboom.io)
+- **Real estate:** [Homes by Zakk](https://www.facebook.com/HomesbyZakk)
 - **Digital media:** [ebrookstudios.com](https://ebrookstudios.com)
 - **Portfolio:** [Project index](https://github.com/zakkeasterbrook/portfolio)
 
