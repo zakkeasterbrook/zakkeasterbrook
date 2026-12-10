@@ -1,36 +1,30 @@
 # Zakk Easterbrook
 
-**Independent researcher · Software builder · Entrepreneur · Real estate professional**
+**Mathematics. Machines. Code. Commerce.**
 
-I work at the intersection of mathematics, code, cryptography and intelligent systems. I build full-stack applications, investigate computational limits, reconstruct historical blockchain evidence and explore decentralized architectures.
+Independent researcher, multidisciplinary builder, entrepreneur and real estate professional.
 
-My interests are shaped by first-principles mathematics, quantitative reasoning, the original cypherpunk ethos and the idea that complex systems should be understood from the underlying primitives upward.
+I like understanding how things work — especially when the answer isn't obvious. Sometimes that means writing software. Sometimes it means working through a mathematical problem, building a machine, studying a protocol or looking at a business from an entirely different angle.
 
 ```text
-zakkeasterbrook
-  > mathematics before assumptions
-  > evidence before consensus
-  > code before claims
-  > verify independently
+> question the premise
+> inspect the mechanism
+> build the experiment
+> verify the result
+> repeat
 ```
-
-*The interesting part is usually one layer deeper.*
-
-## A little history
-
-Raised on a family Macintosh, floppy disks and the early internet. Windows by preference. AIM, LimeWire and BitTorrent by era.
-
-CAD, circuits, machines, cameras and code. Different tools, same curiosity. I learned to program because I wanted to make things that didn't exist yet.
-
-Not everything I've built is on GitHub.
 
 **White hat. Black felt underneath.**
 
-## Always learning
+[Research](#research) · [Software](#software-and-systems) · [Hardware](#physical-computing-electronics-and-machine-building) · [Business & creative work](#beyond-the-code)
 
-Learning is what drives me. Once I understand how something works, I naturally become curious about what I do not yet understand. I enjoy moving between disciplines, challenging my own assumptions, and turning unfamiliar ideas into experiments, software or physical systems.
+## Curiosity is the constant
 
-I am not interested in being defined by a fixed set of skills. I would rather keep expanding what I can understand and build. The most rewarding part of solving a problem is discovering the next question.
+From a family Macintosh and floppy disks to Windows, early peer-to-peer networks and modern AI. CAD, circuits, cameras, mechanical locks, networks and code. Different tools, same curiosity.
+
+I learned to program because I wanted to make things that didn't exist yet. I learned networking because real systems needed to communicate. I keep learning because the next unanswered question is usually more interesting than the last answer.
+
+Not everything I've built is on GitHub.
 
 ## Current areas of investigation
 
@@ -82,7 +76,7 @@ Additional public experiments: [3DME](https://github.com/zakkeasterbrook/3DME), 
 | AI systems | LLM integration, prompt engineering, multimodal generation, model APIs, agent orchestration, inference research, GPU/CUDA experimentation |
 | Blockchain and cryptography | Bitcoin Core, raw block data, UTXO analysis, ExtraNonce analysis, SHA-256, digital signatures, Solana, experimental blockchain state machines |
 | Computational research | Statistical analysis, numerical experiments, combinatorics, sequence analysis, stylometry, independent replication, reproducibility |
-| Desktop and networking | C#, .NET, Python, Tkinter, Windows, LAN messaging, command-line tools |
+| Desktop and networking | C#, .NET, Python, Tkinter, Windows, TCP/IP, NAT, port forwarding, router configuration, LAN messaging, remote connectivity and network diagnostics |
 | Digital engineering | CAD, photogrammetry, 3D reconstruction, photography, video production, interactive visualization, NFC/RFID experimentation |
 | Commercial systems | Stripe, Clerk, authentication, credit-based billing, technical SEO, analytics, business workflow automation |
 
@@ -90,7 +84,7 @@ I also explore Rust, Anchor, functional programming and privacy-preserving syste
 
 ## Beyond the code
 
-Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
+Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes Ohio real estate (licensed since 2014), marketing, photography and digital media through Ebrook Studios, alongside practical experience in networking, physical security, embedded electronics and machine building.
 
 | Discipline | Practical experience |
 | :--- | :--- |
@@ -116,6 +110,7 @@ My interests extend beyond the screen. I have worked on physical machine builds,
 | Physical machine building | Hands-on machine assembly, mechanical design exploration, component integration, testing and troubleshooting. |
 | Connected devices | Home automation, device communication, local control and Internet of Things concepts. |
 | Spatial computing | Photogrammetry, image-based 3D reconstruction, digital replicas of physical spaces, immersive environments and interactive 3D presentation. |
+| Security systems | Physical security, mechanical locks and safes, CCTV/DVR systems, surveillance networking and remote-access configuration. |
 | Hardware experimentation | GPU computing, NFC/RFID readers, computer hardware, peripherals and local computing environments. |
 
 ### 3D and photogrammetry
