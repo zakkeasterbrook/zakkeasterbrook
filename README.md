@@ -16,11 +16,11 @@ zakkeasterbrook
 
 *The interesting part is usually one layer deeper.*
 
-## Origins // 2006
+## Origins // 1990s
 
-My interest in computers began in my early teens, around 2006. My first PC opened a world of experimentation: Windows, peer-to-peer networks, BitTorrent, digital media, optical discs and the freedom to explore how software and computers worked.
+My first PC dates back to the 1990s. Growing up with Windows, I became fascinated by computers and the possibilities of the early internet. By my early teens, around 2006, I was exploring peer-to-peer networks, BitTorrent, digital media and optical discs, and beginning to write code.
 
-I spent four years taking computer classes in high school. Long before publishing code publicly, I was learning, experimenting and building privately. Windows has remained a familiar environment throughout that journey.
+I spent four years taking computer classes in high school, continuing a curiosity that began years earlier. Long before publishing code publicly, I was learning, experimenting and building privately. Windows has remained a familiar environment throughout that journey.
 
 GitHub is a window into my work, not an exhaustive record of it. Some experiments are better left in the workshop.
 
