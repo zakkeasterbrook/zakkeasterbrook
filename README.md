@@ -16,6 +16,18 @@ zakkeasterbrook
 
 *The interesting part is usually one layer deeper.*
 
+## Origins // 2006
+
+My interest in computers began in my early teens, around 2006. My first PC opened a world of experimentation: Windows, peer-to-peer networks, BitTorrent, digital media, optical discs and the freedom to explore how software and computers worked.
+
+I spent four years taking computer classes in high school. Long before publishing code publicly, I was learning, experimenting and building privately. Windows has remained a familiar environment throughout that journey.
+
+GitHub is a window into my work, not an exhaustive record of it. Some experiments are better left in the workshop.
+
+**White hat. Black felt underneath.**
+
+Curiosity without conventional boundaries. Responsibility without surrendering independent thought.
+
 ## Always learning
 
 Learning is what drives me. Once I understand how something works, I naturally become curious about what I do not yet understand. I enjoy moving between disciplines, challenging my own assumptions, and turning unfamiliar ideas into experiments, software or physical systems.
