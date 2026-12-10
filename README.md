@@ -35,5 +35,6 @@ Python · TypeScript · JavaScript · C# · SQL · Next.js · React · Tailwind 
 
 ## Real estate
 
-Zakk Easterbrook is a licensed Ohio real estate agent, licensed since 2014, with more than 10 years in real estate.
-<!-- REAL_ESTATE_LINK -->
+Zakk Easterbrook is a Realtor® with CENTURY 21 Lakeside Realty, licensed in Ohio real estate since 2014, and a real estate photographer.
+
+[Homes by Zakk on Facebook](https://www.facebook.com/HomesbyZakk)
