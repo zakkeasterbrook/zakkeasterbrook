@@ -16,17 +16,15 @@ zakkeasterbrook
 
 *The interesting part is usually one layer deeper.*
 
-## Origins // 1990s
+## A little history
 
-My computing journey began in the 1990s, when I had a Macintosh. I was hooked on computers from an early age, and Windows eventually became my preferred computing environment. The PC was never just a tool or a pastime; it was a world I could explore endlessly, a place to learn, experiment, take things apart and discover what was possible. By my early teens, around 2006, I was exploring peer-to-peer networks, BitTorrent, digital media and optical discs, and beginning to write code.
+Raised on a family Macintosh, floppy disks and the early internet. Windows by preference. AIM, LimeWire and BitTorrent by era.
 
-I spent four years taking computer classes in high school, continuing a curiosity that began years earlier. Long before publishing code publicly, I was learning, experimenting and building privately. Windows has remained a familiar environment throughout that journey.
+CAD, circuits, machines, cameras and code. Different tools, same curiosity. I learned to program because I wanted to make things that didn't exist yet.
 
-GitHub is a window into my work, not an exhaustive record of it. Some experiments are better left in the workshop.
+Not everything I've built is on GitHub.
 
 **White hat. Black felt underneath.**
-
-Curiosity without conventional boundaries. Responsibility without surrendering independent thought.
 
 ## Always learning
 
@@ -85,7 +83,7 @@ Additional public experiments: [3DME](https://github.com/zakkeasterbrook/3DME), 
 | Blockchain and cryptography | Bitcoin Core, raw block data, UTXO analysis, ExtraNonce analysis, SHA-256, digital signatures, Solana, experimental blockchain state machines |
 | Computational research | Statistical analysis, numerical experiments, combinatorics, sequence analysis, stylometry, independent replication, reproducibility |
 | Desktop and networking | C#, .NET, Python, Tkinter, Windows, LAN messaging, command-line tools |
-| Digital engineering | Photogrammetry, 3D reconstruction, photography, video production, interactive visualization, NFC/RFID experimentation |
+| Digital engineering | CAD, photogrammetry, 3D reconstruction, photography, video production, interactive visualization, NFC/RFID experimentation |
 | Commercial systems | Stripe, Clerk, authentication, credit-based billing, technical SEO, analytics, business workflow automation |
 
 I also explore Rust, Anchor, functional programming and privacy-preserving systems. My work combines hands-on development, AI-assisted engineering, technical direction and independent verification; project repositories document the actual scope of implementation.
