@@ -1,18 +1,29 @@
 # Zakk Easterbrook
 
-**Independent computational researcher · Full-stack software developer · AI systems builder**
+**Independent computational researcher · Mathematical systems thinker · Full-stack software builder**
 
-I build software, investigate systems, and question the assumptions underneath them. My work spans artificial intelligence inference, applied mathematics, Bitcoin protocol research, decentralized software, and full-stack Next.js applications.
+I work at the intersection of mathematics, code, cryptography and intelligent systems. I build full-stack applications, investigate computational limits, reconstruct historical blockchain evidence and explore decentralized architectures.
+
+My interests are shaped by first-principles mathematics, quantitative reasoning, the original cypherpunk ethos and the idea that complex systems should be understood from the underlying primitives upward.
 
 ```text
 zakkeasterbrook
-  > build systems
-  > inspect the underlying data
-  > reproduce the result
-  > question the assumption
+  > mathematics before assumptions
+  > evidence before consensus
+  > code before claims
+  > verify independently
 ```
 
 *The interesting part is usually one layer deeper.*
+
+## Current areas of investigation
+
+- Mathematical bounds on computation and AI inference.
+- Quantitative methods: probability, statistical inference, numerical modeling and sensitivity analysis.
+- Bitcoin's earliest protocol history, mining behavior and cryptographic evidence.
+- Permissionless systems, peer-to-peer networking and experimental blockchain architecture.
+- Full-stack Next.js applications, autonomous agents and practical AI infrastructure.
+- The relationship between information, computation and decision-making.
 
 ## Research
 
@@ -63,7 +74,7 @@ I also explore Rust, Anchor, functional programming and privacy-preserving syste
 
 ## Background
 
-Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, Bitcoin research and physical systems. His professional background includes aviation maintenance, Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
+Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes aviation maintenance, Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
 
 ## Research and engineering principles
 
