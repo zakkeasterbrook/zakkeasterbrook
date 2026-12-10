@@ -81,12 +81,20 @@ Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology build
 | Real estate | More than a decade of residential real estate experience; approximately 239 MLS transactions and nearly $30 million in MLS sales volume as of November 2026, with additional off-MLS transactions reported. Property valuation, negotiation, market analysis, marketing and transaction management. |
 | Entrepreneurship | Commercial product development, business strategy, customer experience, pricing, automation and bringing ideas from concept to market. |
 | Aviation and mechanical systems | Aviation maintenance, physical systems troubleshooting, mechanical diagnostics and practical problem-solving. |
-| Photography and filmmaking | Professional property and commercial imagery, visual storytelling, video production, photogrammetry and immersive digital experiences through Ebrook Studios. |
+| Photography and filmmaking | [Ebrook Studios](https://ebrookstudios.com) — professional photography, real estate and architectural imagery, commercial visual production, videography, editing, visual storytelling, photogrammetry and immersive digital experiences. |
+| Marketing and brand development | Real estate and commercial marketing, brand positioning, creative direction, advertising concepts, campaign development, social media content, audience development, search optimization and performance analytics. |
+| Marketing technology | AI-generated advertising, automated publishing workflows, digital lead-generation systems, responsive business websites, email infrastructure, analytics and conversion-oriented product design. |
 | Applied technology | Connecting software, hardware, business operations and real-world needs through practical tools and experiments. |
 
-I do not see these disciplines as separate identities. Real estate teaches negotiation, valuation and human behavior. Mechanical work teaches precision and respect for physical constraints. Photography teaches observation. Mathematics and code provide a way to model, test and build. Entrepreneurship connects all of them to problems worth solving.
+I do not see these disciplines as separate identities. Real estate teaches negotiation, valuation and human behavior. Mechanical work teaches precision and respect for physical constraints. Photography teaches observation, composition and visual communication. Marketing teaches how to connect an idea with an audience and communicate its value. Mathematics and code provide a way to model, test and build. Entrepreneurship connects all of them to problems worth solving.
 
 My interests are not limited to a single industry, language or technical specialty. I am drawn to problems that require learning across boundaries.
+
+## Ebrook Studios — creative technology and marketing
+
+Through [Ebrook Studios](https://ebrookstudios.com), I bring together photography, filmmaking, digital media and technology. My creative work informs how I design software interfaces, present real estate, develop commercial brands and build AI-powered media tools.
+
+My marketing experience spans property campaigns, listing photography, promotional video, social media strategy, copywriting, digital branding, technical SEO, website development and analytics. I approach marketing as both a creative discipline and a measurable system: understand the audience, communicate clearly, test the approach and improve it.
 
 ## Research and engineering principles
 
