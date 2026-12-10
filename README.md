@@ -74,19 +74,18 @@ I also explore Rust, Anchor, functional programming and privacy-preserving syste
 
 ## Beyond the code
 
-Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes aviation maintenance, Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
+Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, quantitative analysis, Bitcoin research, cryptography and physical systems. His research interests include efficient inference, mathematical verification, decentralized protocols and the reproducibility of computational claims. His professional background includes Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
 
 | Discipline | Practical experience |
 | :--- | :--- |
 | Real estate | More than a decade of residential real estate experience; approximately 239 MLS transactions and nearly $30 million in MLS sales volume as of November 2026, with additional off-MLS transactions reported. Property valuation, negotiation, market analysis, marketing and transaction management. |
 | Entrepreneurship | Commercial product development, business strategy, customer experience, pricing, automation and bringing ideas from concept to market. |
-| Aviation and mechanical systems | Aviation maintenance, physical systems troubleshooting, mechanical diagnostics and practical problem-solving. |
 | Photography and filmmaking | [Ebrook Studios](https://ebrookstudios.com) — professional photography, real estate and architectural imagery, commercial visual production, videography, editing, visual storytelling, photogrammetry and immersive digital experiences. |
 | Marketing and brand development | Real estate and commercial marketing, brand positioning, creative direction, advertising concepts, campaign development, social media content, audience development, search optimization and performance analytics. |
 | Marketing technology | AI-generated advertising, automated publishing workflows, digital lead-generation systems, responsive business websites, email infrastructure, analytics and conversion-oriented product design. |
 | Applied technology | Connecting software, hardware, business operations and real-world needs through practical tools and experiments. |
 
-I do not see these disciplines as separate identities. Real estate teaches negotiation, valuation and human behavior. Mechanical work teaches precision and respect for physical constraints. Photography teaches observation, composition and visual communication. Marketing teaches how to connect an idea with an audience and communicate its value. Mathematics and code provide a way to model, test and build. Entrepreneurship connects all of them to problems worth solving.
+I do not see these disciplines as separate identities. Real estate teaches negotiation, valuation and human behavior. Machine building teaches precision and respect for physical constraints. Photography teaches observation, composition and visual communication. Marketing teaches how to connect an idea with an audience and communicate its value. Mathematics and code provide a way to model, test and build. Entrepreneurship connects all of them to problems worth solving.
 
 My interests are not limited to a single industry, language or technical specialty. I am drawn to problems that require learning across boundaries.
 
