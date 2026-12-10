@@ -26,6 +26,16 @@ I learned to program because I wanted to make things that didn't exist yet. I le
 
 Not everything I've built is on GitHub.
 
+## People, purpose and freedom
+
+I love learning, but sharing what I learn is even more rewarding. Helping someone solve a problem, understand something new or experience something meaningful is one of the greatest sources of satisfaction in my life.
+
+Technology is a tool. People are the purpose.
+
+I value freedom in its most fundamental sense: the freedom to think, create, move, learn and decide how I spend my time. The freedom to direct my own atoms through space and time.
+
+Build useful things. Share knowledge. Create experiences. Leave people better than you found them.
+
 ## Current areas of investigation
 
 - Mathematical bounds on computation and AI inference.
