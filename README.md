@@ -16,6 +16,12 @@ zakkeasterbrook
 
 *The interesting part is usually one layer deeper.*
 
+## Always learning
+
+Learning is what drives me. Once I understand how something works, I naturally become curious about what I do not yet understand. I enjoy moving between disciplines, challenging my own assumptions, and turning unfamiliar ideas into experiments, software or physical systems.
+
+I am not interested in being defined by a fixed set of skills. I would rather keep expanding what I can understand and build. The most rewarding part of solving a problem is discovering the next question.
+
 ## Current areas of investigation
 
 - Mathematical bounds on computation and AI inference.
