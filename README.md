@@ -1,27 +1,91 @@
 # Zakk Easterbrook
 
-Software developer and Ohio Realtor®.
+**Independent computational researcher · Full-stack software developer · AI systems builder**
 
-I build full-stack web apps, AI tools, and Bitcoin and blockchain projects, mostly in TypeScript, Next.js and Python. I've been licensed in Ohio real estate since 2014 and work with CENTURY 21 Lakeside Realty, and I run Ebrook Studios, my photography business.
+I build software, investigate systems, and question the assumptions underneath them. My work spans artificial intelligence inference, applied mathematics, Bitcoin protocol research, decentralized software, and full-stack Next.js applications.
 
-## Projects
+```text
+zakkeasterbrook
+  > build systems
+  > inspect the underlying data
+  > reproduce the result
+  > question the assumption
+```
 
-| Project | What it does |
-|:--|:--|
-| [Spotboom](https://spotboom.io) | A live platform where small businesses make video ads with AI. |
-| [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit) | Checks a published timing test on early Bitcoin blocks and shows that the script read the wrong block's timestamp. |
-| [PA5](https://github.com/zakkeasterbrook/PA5) | A prototype that works out whether an AI model's attention decision is settled before reading the full key-value cache. |
-| [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab) | An open place to submit problems and work through them with AI and human review. |
-| [Bitchat Windows](https://github.com/zakkeasterbrook/bitchat-windows) | A Windows chat app that works over a local network, with no server and no accounts. |
-| AtomChain | A Python blockchain prototype that signs, submits and finalizes transactions locally. |
-| Ascend | A Solana app for creating tokens on the Devnet test network, with a Phantom wallet connection. |
+*The interesting part is usually one layer deeper.*
 
-## Stack
+## Research
 
-TypeScript · Next.js · React · Python · JavaScript · C# · SQL · Tailwind CSS · Node.js · Supabase · Firebase · Vercel · Solana
+| Project | Focus |
+| :--- | :--- |
+| [Predictive Atom 5 (PA5)](https://github.com/zakkeasterbrook/PA5) | Decision-certified key–value cache retrieval for efficient AI inference. Mathematical error bounds, selective retrieval, synthetic benchmarks and numerical auditing. |
+| [Adaptive Compute Barrier](https://github.com/zakkeasterbrook/PA5/tree/main/research/adaptive-compute-barrier) | Preliminary mathematical research into score-aware inference budgets and adaptive computation. |
+| [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit) | Reproduction and correction of a published early Bitcoin mining timing test, using historical block headers and independent PHP/Python calculations. |
+| [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab) | Open collaborative investigation of mathematical, computational and practical problems, with human review and reproducible evidence. |
 
-## Links
+### Selected technical observations
 
-- [Portfolio](https://github.com/zakkeasterbrook/portfolio)
-- [Homes by Zakk](https://www.facebook.com/HomesbyZakk)
-- [Ebrook Studios](https://ebrookstudios.com)
+- **Bitcoin:** The Patoshi audit documents a 71-second block timestamp difference reported as 630 seconds by a published script. Across the audited dataset, the original implementation reports 5 of 1,881 selected differences below five minutes; implementing the stated rule gives 276 of 754. The samples differ, include negative differences, and do not establish miner identity.
+- **AI inference:** PA5 explores conditions under which an attention decision can be certified without reading the entire KV cache. The mathematical guarantee is restricted to the stated exact-arithmetic setting; a documented floating-point counterexample limits the original implementation. See the [numerical audit](https://github.com/zakkeasterbrook/PA5/blob/main/AUDIT.md).
+- **Mathematics:** Research interests include combinatorics, permutation groups, adaptive computation, numerical verification and experimental reasoning.
+
+Research is preliminary where indicated in the original repositories. I value counterexamples as much as successful experiments.
+
+## Software and systems
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [Spotboom](https://spotboom.io) | Commercial AI video SaaS: Next.js, model orchestration, authentication, credit accounting, payments and asynchronous media generation. |
+| [Bitchat Windows](https://github.com/zakkeasterbrook/bitchat-windows) | Offline peer-to-peer LAN messaging for Windows using .NET 8; no central server or account requirement. |
+| [TreeMaster Pro](https://github.com/zakkeasterbrook/TreeMaster_Pro) | Python/Tkinter desktop developer tool for file-tree management, project scaffolding and integrated code editing. |
+| [Agent Foundry](https://github.com/zakkeasterbrook/agent-foundry) | Experimental agent-first infrastructure, manifests, proof schemas and human-controlled automation. |
+| [Pokédex](https://github.com/zakkeasterbrook/Pokedex) | Interactive collection application with mobile camera capture, persistent user collections and Supabase authentication. |
+| [BlockPulse](https://github.com/zakkeasterbrook/blockpulse-next) | Next.js application project. |
+| AtomChain | Experimental Python blockchain prototype with signed transactions, account state and local block finalization. |
+| Ascend | Solana Devnet token issuance application with Phantom wallet integration; experimental market architecture. |
+
+Additional public experiments: [3DME](https://github.com/zakkeasterbrook/3DME), [Dynamic Reality Overlay](https://github.com/zakkeasterbrook/dynamic-reality-overlay), [ARFUN](https://github.com/zakkeasterbrook/ARFUN), and [digital business cards](https://github.com/zakkeasterbrook/owens-construction-card).
+
+## Technical domains
+
+| Domain | Tools, methods and project experience |
+| :--- | :--- |
+| Full-stack applications | Next.js App Router, React, TypeScript, JavaScript, Node.js, Tailwind CSS, dynamic routes, serverless APIs, responsive interfaces |
+| Backend and infrastructure | Python, SQL, SQLite, Turso/libSQL, Supabase, Firebase, Vercel, Git, GitHub, webhooks, asynchronous jobs, deployment diagnostics |
+| AI systems | LLM integration, prompt engineering, multimodal generation, model APIs, agent orchestration, inference research, GPU/CUDA experimentation |
+| Blockchain and cryptography | Bitcoin Core, raw block data, UTXO analysis, ExtraNonce analysis, SHA-256, digital signatures, Solana, experimental blockchain state machines |
+| Computational research | Statistical analysis, numerical experiments, combinatorics, sequence analysis, stylometry, independent replication, reproducibility |
+| Desktop and networking | C#, .NET, Python, Tkinter, Windows, LAN messaging, command-line tools |
+| Digital engineering | Photogrammetry, 3D reconstruction, photography, video production, interactive visualization, NFC/RFID experimentation |
+| Commercial systems | Stripe, Clerk, authentication, credit-based billing, technical SEO, analytics, business workflow automation |
+
+I also explore Rust, Anchor, functional programming and privacy-preserving systems. My work combines hands-on development, AI-assisted engineering, technical direction and independent verification; project repositories document the actual scope of implementation.
+
+## Background
+
+Zakk Easterbrook (GitHub: **zakkeasterbrook**) is a self-taught technology builder and independent researcher based in the United States. His work connects software engineering, artificial intelligence, computational mathematics, Bitcoin research and physical systems. His professional background includes aviation maintenance, Ohio real estate (licensed since 2014), and digital media through Ebrook Studios.
+
+## Research and engineering principles
+
+- Start with primary data.
+- Make claims reproducible.
+- Separate implemented systems from proposed architectures.
+- Preserve evidence and document limitations.
+- Build tools that make complex technology accessible.
+
+## Identity and primary sources
+
+- **Name:** Zakk Easterbrook
+- **GitHub:** [github.com/zakkeasterbrook](https://github.com/zakkeasterbrook)
+- **AI research:** [PA5](https://github.com/zakkeasterbrook/PA5)
+- **Bitcoin research:** [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit)
+- **Open research:** [Open Problems Lab](https://github.com/zakkeasterbrook/open-problems-lab)
+- **Commercial AI:** [spotboom.io](https://spotboom.io)
+- **Digital media:** [ebrookstudios.com](https://ebrookstudios.com)
+- **Portfolio:** [Project index](https://github.com/zakkeasterbrook/portfolio)
+
+For research citations, use the original repository, its citation metadata, versioned releases and documented limitations.
+
+---
+
+*Trust the evidence. Inspect the implementation.*
