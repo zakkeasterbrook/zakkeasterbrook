@@ -1,10 +1,12 @@
 # Zakk Easterbrook
 
-**Mathematics. Machines. Code. Commerce.**
+**Mathematics · Machines · Code · Commerce**
 
 Independent researcher, multidisciplinary builder, entrepreneur and real estate professional.
 
-I like understanding how things work — especially when the answer isn't obvious. Sometimes that means writing software. Sometimes it means working through a mathematical problem, building a machine, studying a protocol or looking at a business from an entirely different angle.
+> A well-framed problem has an obvious answer.
+
+I like understanding how things work, especially when the answer isn't obvious. Mathematics, software, mechanical systems, markets and human behavior are different ways of looking at a world that never stops giving us questions.
 
 ```text
 > question the premise
@@ -14,27 +16,31 @@ I like understanding how things work — especially when the answer isn't obviou
 > repeat
 ```
 
-**White hat. Black felt underneath.**
-
 [Research](#research) · [Software](#software-and-systems) · [Hardware](#physical-computing-electronics-and-machine-building) · [Business & creative work](#beyond-the-code)
 
-## Curiosity is the constant
+## Curiosity, existence and freedom
 
-From a family Macintosh and floppy disks to Windows, early peer-to-peer networks and modern AI. CAD, circuits, cameras, mechanical locks, networks and code. Different tools, same curiosity.
+The fact that matter can organize into beings capable of questioning their own existence is, to me, extraordinary. We can measure energy, quantify information and model computation, yet the nature of consciousness and the meaning of existence remain profound open questions.
 
-I learned to program because I wanted to make things that didn't exist yet. I learned networking because real systems needed to communicate. I keep learning because the next unanswered question is usually more interesting than the last answer.
+We are part of the very system we are trying to understand.
+
+I learn because every answer reveals another question. I build because ideas deserve to be tested. I share because helping someone understand something, solve a problem or enjoy a meaningful experience is one of life's greatest rewards.
+
+Freedom, to me, is the ability to direct my own atoms through space and time — to choose what I learn, what I create and how I spend the time I have.
+
+**Technology is a tool. People are the purpose. Curiosity is the constant.**
+
+## A little history
+
+A family Macintosh, floppy disks, Windows and the early peer-to-peer internet. CAD, circuits, cameras, mechanical locks, networks and code. Different tools, same curiosity.
+
+I learned to program because I wanted to make things that didn't exist yet. I learned networking because real systems needed to communicate. I have never been particularly interested in staying within the boundaries of one discipline.
 
 Not everything I've built is on GitHub.
 
-## People, purpose and freedom
+*White hat. Black felt underneath.*
 
-I love learning, but sharing what I learn is even more rewarding. Helping someone solve a problem, understand something new or experience something meaningful is one of the greatest sources of satisfaction in my life.
-
-Technology is a tool. People are the purpose.
-
-I value freedom in its most fundamental sense: the freedom to think, create, move, learn and decide how I spend my time. The freedom to direct my own atoms through space and time.
-
-Build useful things. Share knowledge. Create experiences. Leave people better than you found them.
+---
 
 ## Current areas of investigation
 
