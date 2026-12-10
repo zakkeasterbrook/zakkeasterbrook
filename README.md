@@ -2,7 +2,7 @@
 
 I build Next.js apps, wire sensors into machines, and turn photographs of real places into 3D models. I’m an independent researcher, an Ohio real estate agent, and the photographer behind Ebrook Studios. One of my favorite things I’ve ever found in code was 559 seconds that didn’t belong there.
 
-> A well-framed problem has an obvious answer.
+> A well-framed problem has an obvious solution.
 
 [Full-page portfolio](https://zakkeasterbrook.github.io/zakkeasterbrook/) · [Research](#research) · [Companies and brands](#companies-and-brands) · [Software](#software-and-systems) · [Hardware and 3D](#hardware-and-3d)
 
