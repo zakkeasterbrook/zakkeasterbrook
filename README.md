@@ -18,7 +18,7 @@ zakkeasterbrook
 
 ## Origins // 1990s
 
-My first PC dates back to the 1990s. Growing up with Windows, I became fascinated by computers and the possibilities of the early internet. By my early teens, around 2006, I was exploring peer-to-peer networks, BitTorrent, digital media and optical discs, and beginning to write code.
+My first PC dates back to the 1990s. Growing up with Windows, I was hooked on computers. The PC was never just a tool or a pastime; it was a world I could explore endlessly, a place to learn, experiment, take things apart and discover what was possible. By my early teens, around 2006, I was exploring peer-to-peer networks, BitTorrent, digital media and optical discs, and beginning to write code.
 
 I spent four years taking computer classes in high school, continuing a curiosity that began years earlier. Long before publishing code publicly, I was learning, experimenting and building privately. Windows has remained a familiar environment throughout that journey.
 
