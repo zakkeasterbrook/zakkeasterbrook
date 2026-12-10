@@ -2,7 +2,7 @@
 
 Software developer and Ohio Realtor®.
 
-I build full-stack web apps, AI tools and blockchain projects, mostly in TypeScript, Next.js and Python. I've been licensed in Ohio real estate since 2014 and work with CENTURY 21 Lakeside Realty, and I run Ebrook Studios, my photography business.
+I build full-stack web apps, AI tools, and Bitcoin and blockchain projects, mostly in TypeScript, Next.js and Python. I've been licensed in Ohio real estate since 2014 and work with CENTURY 21 Lakeside Realty, and I run Ebrook Studios, my photography business.
 
 ## Projects
 
