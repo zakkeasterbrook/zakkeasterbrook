@@ -1,7 +1,5 @@
 # Zakk Easterbrook
 
-![Decorative Bitcoin genesis block hexadecimal rain](assets/genesis-rain.svg)
-
 **Mathematics · Machines · Code · Commerce**
 
 Independent researcher, multidisciplinary builder, entrepreneur and real estate professional.
