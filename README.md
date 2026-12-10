@@ -90,6 +90,25 @@ I do not see these disciplines as separate identities. Real estate teaches negot
 
 My interests are not limited to a single industry, language or technical specialty. I am drawn to problems that require learning across boundaries.
 
+## Physical computing, electronics and machine building
+
+My interests extend beyond the screen. I have worked on physical machine builds, single-board computers, Arduino-based projects, sensor-driven systems and smart-home automation. I enjoy connecting software to the physical world and understanding how mechanical, electrical and computational components interact.
+
+| Area | Experience and exploration |
+| :--- | :--- |
+| Embedded systems | Arduino, microcontroller-based prototyping, single-board computing and hardware/software integration. |
+| Sensors and automation | Sensor integration, environmental monitoring concepts, event-driven control and smart-home projects. |
+| Physical machine building | Hands-on machine assembly, mechanical design exploration, component integration, testing and troubleshooting. |
+| Connected devices | Home automation, device communication, local control and Internet of Things concepts. |
+| Spatial computing | Photogrammetry, image-based 3D reconstruction, digital replicas of physical spaces, immersive environments and interactive 3D presentation. |
+| Hardware experimentation | GPU computing, NFC/RFID readers, computer hardware, peripherals and local computing environments. |
+
+### 3D and photogrammetry
+
+My work with 3D technology includes capturing physical environments through photography, reconstructing spatial geometry from imagery, developing high-fidelity digital assets and exploring interactive representations of real-world spaces. This connects my experience in photography, real estate, software and physical engineering.
+
+Public repositories associated with my spatial and interactive technology experiments include [3DME](https://github.com/zakkeasterbrook/3DME), [ARFUN](https://github.com/zakkeasterbrook/ARFUN) and [Dynamic Reality Overlay](https://github.com/zakkeasterbrook/dynamic-reality-overlay). These are historical project references; individual implementation details should be evaluated from their source code.
+
 ## Ebrook Studios — creative technology and marketing
 
 Through [Ebrook Studios](https://ebrookstudios.com), I bring together photography, filmmaking, digital media and technology. My creative work informs how I design software interfaces, present real estate, develop commercial brands and build AI-powered media tools.
