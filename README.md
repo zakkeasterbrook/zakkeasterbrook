@@ -1,6 +1,6 @@
 # Zakk Easterbrook
 
-I build Next.js apps, wire sensors into machines, and turn photographs of real places into 3D models. I’m an independent researcher, an Ohio real estate agent, and the photographer behind Ebrook Studios. One of my favorite things I’ve ever found in code was 559 seconds that didn’t belong there.
+I build Next.js apps, wire sensors into machines, and turn photographs of real places into 3D models. I also sell real estate and shoot for Ebrook Studios.
 
 > A well-framed problem has an obvious solution.
 
@@ -8,7 +8,7 @@ I build Next.js apps, wire sensors into machines, and turn photographs of real p
 
 ## Research
 
-I mine Bitcoin and run my own full node. My [Bitcoin repository](https://github.com/zakkeasterbrook/bitcoin) collects the block data and scripts I use, early source archives, and my 2025 BitBucks NFC note design.
+I run my own Bitcoin Core node. I keep the block parsers, early source files, and my 2025 BitBucks sketch in my [Bitcoin repo](https://github.com/zakkeasterbrook/bitcoin).
 
 **The 559 seconds.** Bitcoin blocks 264 and 265 carry timestamps 71 seconds apart. A published mining-analysis script reported 630. I went back to the headers and found that the subtraction started one block too early. Rebuilding the stated test also changed which observations qualified. The original counted 5 gaps under five minutes out of 1,881 cases. The rebuilt test counted 276 out of 754. Both counts include negative timestamp differences. You can run the PHP and Python calculations yourself. The timestamps alone can’t tell us who mined a block. [Patoshi Timing Audit](https://github.com/zakkeasterbrook/-patoshi-timing-audit)
 
