@@ -8,6 +8,8 @@ I build Next.js apps, wire sensors into machines, and turn photographs of real p
 
 ## Research
 
+[Scroll](https://github.com/zakkeasterbrook/scroll-preservation) explores how to recover a signed document after its publisher disappears. The offline demo lets you disconnect a simulated host and verify the recovered text.
+
 **[Early Bitcoin research](https://github.com/zakkeasterbrook/bitcoin/blob/main/papers/early-bitcoin.md)** · I found two solutions to Bitcoin block 18,233 in the same timestamp interval. The public mining code would have stopped at the earlier one. I’ve published the proof alongside two studies of how early wallets chose which coins to spend.
 
 I run my own Bitcoin Core node. I keep the block parsers, early source files, and my 2025 BitBucks sketch in my [Bitcoin repo](https://github.com/zakkeasterbrook/bitcoin).
